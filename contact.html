@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系方式 | 杰森个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="返回首页">
+      <img src="images/logo.png" alt="杰森个人标识">
+      <span>杰森</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于我</a>
+      <a href="projects.html">项目作品</a>
+      <a href="skills.html">技能展示</a>
+      <a href="contact.html">联系方式</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>联系方式</h1>
+      <p>如果你对我的作品、学习经历或实习合作感兴趣，可以通过下面的信息联系我。</p>
+    </section>
+
+    <section class="section contact-layout">
+      <article class="content-card contact-info">
+        <h2>联系信息</h2>
+        <ul class="info-list">
+          <li><strong>邮箱</strong><a href="mailto:linchuan@example.com">linchuan@example.com</a></li>
+          <li><strong>电话</strong><a href="tel:13800000000">138-0000-0000</a></li>
+          <li><strong>城市</strong><span>中国 · 可远程协作</span></li>
+          <li><strong>方向</strong><span>前端开发 / Web 页面制作</span></li>
+        </ul>
+      </article>
+
+      <form class="content-card contact-form" id="contactForm" novalidate>
+        <h2>发送留言</h2>
+        <label for="name">姓名</label>
+        <input id="name" name="name" type="text" placeholder="请输入你的姓名" required>
+
+        <label for="email">邮箱</label>
+        <input id="email" name="email" type="email" placeholder="请输入联系邮箱" required>
+
+        <label for="message">留言</label>
+        <textarea id="message" name="message" rows="5" placeholder="请输入想沟通的内容" required></textarea>
+
+        <button class="btn primary" type="submit">提交留言</button>
+        <p class="form-message" id="contactMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 杰森个人作品集</p>
+    <a href="index.html">返回首页</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

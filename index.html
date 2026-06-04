@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 | 杰森个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="返回首页">
+      <img src="images/logo.png" alt="杰森个人标识">
+      <span>杰森</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于我</a>
+      <a href="projects.html">项目作品</a>
+      <a href="skills.html">技能展示</a>
+      <a href="contact.html">联系方式</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal Portfolio</p>
+        <h1>你好，我是杰森，一名前端开发学习者。</h1>
+        <p>我使用 HTML、CSS 和 JavaScript 构建简洁、清晰、响应式的网页作品。这个网站用于展示我的个人简历、技能成长和项目实践。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="projects.html">查看项目</a>
+          <a class="btn secondary" href="contact.html">联系我</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="avatar">
+          <img src="images/logo.png" alt="杰森头像">
+        </div>
+        <h2>杰森</h2>
+        <p>前端开发 / 个人简历 / 项目作品集</p>
+        <dl>
+          <div><dt>目标岗位</dt><dd>前端实习 / 初级前端</dd></div>
+          <div><dt>核心技术</dt><dd>HTML · CSS · JavaScript</dd></div>
+          <div><dt>作品定位</dt><dd>求职展示与课程项目汇总</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <p class="eyebrow">What I Do</p>
+        <h2>我能完成什么</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span>01</span>
+          <h3>静态页面开发</h3>
+          <p>根据页面结构完成首页、列表页、详情页、表单页等常见网页开发。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>响应式布局</h3>
+          <p>使用 Flex、Grid 和媒体查询适配桌面端、平板和移动端浏览体验。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>基础交互实现</h3>
+          <p>使用原生 JavaScript 完成导航、筛选、表单校验和页面动态渲染。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlight-section">
+      <div>
+        <p class="eyebrow">Recent Projects</p>
+        <h2>精选项目</h2>
+        <p>这些项目覆盖作品集、课程页面和交互练习，展示我从页面结构到用户体验的完整实现能力。</p>
+      </div>
+      <div class="quick-list" id="homeProjectList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 杰森个人作品集</p>
+    <a href="contact.html">联系方式</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

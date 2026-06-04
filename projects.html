@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目作品 | 杰森个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="返回首页">
+      <img src="images/logo.png" alt="杰森个人标识">
+      <span>杰森</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于我</a>
+      <a href="projects.html">项目作品</a>
+      <a href="skills.html">技能展示</a>
+      <a href="contact.html">联系方式</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Projects</p>
+      <h1>项目作品</h1>
+      <p>每个项目都围绕一个清晰目标展开，展示页面结构、样式实现和 JavaScript 交互能力。</p>
+    </section>
+
+    <section class="section">
+      <div class="filter-bar" aria-label="项目筛选">
+        <button class="filter-btn active" type="button" data-filter="全部">全部</button>
+        <button class="filter-btn" type="button" data-filter="静态网站">静态网站</button>
+        <button class="filter-btn" type="button" data-filter="课程项目">课程项目</button>
+        <button class="filter-btn" type="button" data-filter="交互练习">交互练习</button>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 杰森个人作品集</p>
+    <a href="contact.html">联系我</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
